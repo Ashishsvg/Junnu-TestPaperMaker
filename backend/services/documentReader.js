@@ -167,12 +167,11 @@ const readDocument = async (fileBuffer) => {
   const result = await mammoth.convertToHtml({
     buffer: fileBuffer,
   });
-
   const $ = cheerio.load(result.value);
   const blocks = [];
 
   // Iterate directly over top-level HTML elements.
-  $.root()
+  $("body")
     .children()
     .each((_, element) => {
       const tag = element.name;
@@ -209,6 +208,7 @@ const readDocument = async (fileBuffer) => {
         }
       }
     });
+
   const processedBlocks = detectFlowcharts(blocks);
 
   const plainText = processedBlocks

@@ -72,6 +72,16 @@ const questionPaperSchema = {
       type: "object",
 
       properties: {
+        formatRole: {
+          type: "string",
+          enum: [
+            "main_question",
+            "activity_heading",
+            "sub_question",
+            "content_heading",
+            "normal",
+          ],
+        },
         type: {
           type: "string",
           enum: ["question", "paragraph", "table", "flowchart", "list"],

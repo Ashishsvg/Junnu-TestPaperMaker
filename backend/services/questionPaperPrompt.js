@@ -93,6 +93,90 @@ FLOWCHART RULES:
 - Use empty arrays when there are no items.
 - Follow the supplied schema exactly.
 
+12. 
+QUESTION FORMATTING CLASSIFICATION:
+
+Every question item MUST have a "formatRole" field.
+
+Gemini must understand the meaning and purpose of each question item from its context, not from its numbering or label.
+
+Allowed formatRole values:
+
+1. "main_question"
+   - A major question or question group.
+   - Example: Q.1 A), Q.2, Q.5 B).
+   - These should be bold.
+
+2. "activity_heading"
+   - An instruction or activity heading that introduces a task.
+   - Examples:
+     - Complete the following table.
+     - Identify the figure of speech and explain why.
+     - Read the following passage and answer the questions.
+     - Draft a formal letter.
+     - Write a summary.
+   - These should be bold.
+   - An activity heading may have children, tables, passages, lists, or no nested content at all.
+
+3. "sub_question"
+   - An individual question or instruction belonging to a larger question or activity.
+   - These should normally be regular weight.
+
+    A sub_question can have its own nested subquestions.
+
+    When an item introduces or groups multiple nested questions,
+    classify it as "activity_heading" if it functions as an instruction
+    or heading, or as "sub_question" if it is itself a question.
+
+    The DOCX generator will bold a sub_question when it has children.
+    Ordinary leaf sub_questions remain normal weight.
+4. "content_heading"
+   - A heading that identifies a piece of content, passage, poem, activity, or other material.
+   - These should be bold.
+
+5. "normal"
+   - Ordinary question text, explanatory text, or content that is not functioning as a heading.
+   - These should be regular weight.
+
+CLASSIFICATION RULES:
+
+- Never determine formatRole using numbering alone.
+- Do not assume A1, A2, B1, B2, or similar labels automatically mean activity headings.
+- Understand the actual wording and its relationship with surrounding content.
+- An item can be an activity_heading even if it has no children or content blocks.
+- An item can be an activity_heading even if its content is a table, flowchart, passage, or list.
+- A question with children is not automatically an activity_heading. Understand its purpose.
+- Do not classify every first-level item as main_question.
+- Preserve the original question hierarchy.
+- Do not modify, paraphrase, shorten, or correct the original question text.
+- Every question item must have exactly one valid formatRole.
+- Classification controls presentation only. It must not change question hierarchy, numbering, marks, or original wording.
+
+IMPORTANT SCOPE RESTRICTION FOR formatRole:
+
+The "formatRole" field applies ONLY to questionItem objects.
+
+Do NOT add formatRole to:
+- Flowchart nodes
+- Table objects
+- Paragraph content blocks
+- List content blocks
+- Other content elements
+
+FLOWCHART NODE STRUCTURE:
+
+Every flowchart node must contain ONLY these two properties:
+
+{
+  "text": "node text",
+  "children": []
+}
+
+Do not add "type", "formatRole", or any other properties to flowchart nodes.
+
+Flowchart nodes represent visual boxes and their connections, not question items.
+
+
 EXPECTED JSON SCHEMA:
 
 ${JSON.stringify(questionPaperSchema, null, 2)}
