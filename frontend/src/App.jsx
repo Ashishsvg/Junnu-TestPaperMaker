@@ -215,7 +215,7 @@ function CreatePage ()
   const [ downloadUrl, setDownloadUrl ] = useState( "" );
   const [ downloadName, setDownloadName ] = useState( "formatted-question-paper.docx" );
 
-  const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+  const API_URL = import.meta.env.SECRET_API_URL || "http://localhost:5000";
 
   const validateFile = ( selectedFile ) =>
   {
