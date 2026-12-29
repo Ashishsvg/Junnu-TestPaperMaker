@@ -51,6 +51,7 @@ const questionPaperSchema = {
   required: ["metadata", "sections", "reviewFlags"],
 
   definitions: {
+    // FLOWCHART NODE
     flowchartNode: {
       type: "object",
       properties: {
@@ -68,6 +69,22 @@ const questionPaperSchema = {
       additionalProperties: false,
     },
 
+    // MCQ OPTION
+    mcqOption: {
+      type: "object",
+      properties: {
+        label: {
+          type: "string",
+        },
+        text: {
+          type: "string",
+        },
+      },
+      required: ["label", "text"],
+      additionalProperties: false,
+    },
+
+    // QUESTION ITEM
     questionItem: {
       type: "object",
 
@@ -82,6 +99,7 @@ const questionPaperSchema = {
             "normal",
           ],
         },
+
         type: {
           type: "string",
           enum: ["question", "paragraph", "table", "flowchart", "list"],
@@ -108,14 +126,16 @@ const questionPaperSchema = {
           enum: ["sequential", "choose_one", null],
         },
 
+        // CONTENT BLOCKS
         content: {
           type: "array",
           items: {
             type: "object",
+
             properties: {
               type: {
                 type: "string",
-                enum: ["paragraph", "table", "flowchart", "list"],
+                enum: ["paragraph", "table", "flowchart", "list", "mcq"],
               },
 
               text: { type: ["string", "null"] },
@@ -147,7 +167,17 @@ const questionPaperSchema = {
                 type: "array",
                 items: { type: "string" },
               },
+
+              // STRUCTURED MCQ OPTIONS
+              options: {
+                type: "array",
+                minItems: 2,
+                items: {
+                  $ref: "#/definitions/mcqOption",
+                },
+              },
             },
+
             required: ["type"],
           },
         },

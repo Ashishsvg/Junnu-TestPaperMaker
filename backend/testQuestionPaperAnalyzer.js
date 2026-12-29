@@ -10,7 +10,11 @@ const test = async () => {
   try {
     console.log("\n1. Reading Word document...");
 
-    const filePath = path.join(__dirname, "templates", "school-template.docx");
+    const filePath = path.join(
+      __dirname,
+      "test-input",
+      "random-unformatted-paper.docx",
+    );
 
     const buffer = fs.readFileSync(filePath);
     const documentData = await readDocument(buffer);

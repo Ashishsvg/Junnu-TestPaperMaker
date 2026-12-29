@@ -1,176 +1,34 @@
 {
   "metadata": {
-    "standard": "10 th",
-    "examName": "FIRST TERM EXAM 2026 - 27",
-    "subject": "English",
-    "totalMarks": 80,
-    "duration": "3hours"
+    "standard": null,
+    "examName": null,
+    "subject": "History",
+    "totalMarks": 50,
+    "duration": "2 Hours"
   },
   "sections": [
     {
-      "heading": "SECTION I – LANGUAGE STUDY",
+      "heading": "SECTION A – Short Answer Questions with Internal Choice (OR)",
       "items": [
         {
           "formatRole": "main_question",
           "type": "question",
-          "number": "Q.1 A)",
+          "number": "1",
           "heading": null,
-          "text": "A1. Do as directed: (Any four)",
+          "text": null,
           "marks": {
-            "value": 4,
+            "value": 3,
             "source": "explicit"
           },
-          "childRelation": "sequential",
+          "childRelation": "choose_one",
           "content": [],
           "children": [
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "(1)",
+              "number": null,
               "heading": null,
-              "text": "Pick out the Present Participle and use it in your own sentence: Seeing the watch chain, Della smiled happily.",
-              "marks": {
-                "value": 1,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(2)",
-              "heading": null,
-              "text": "Form Present and Past Participles (last letter doubled): stop",
-              "marks": {
-                "value": 1,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(3)",
-              "heading": null,
-              "text": "Punctuate the following sentence: where knowledge is free",
-              "marks": {
-                "value": 1,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(4)",
-              "heading": null,
-              "text": "Spot the error and correct the sentence: The narrator do not enjoy expensive luncheons.",
-              "marks": {
-                "value": 1,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(5)",
-              "heading": null,
-              "text": "Identify the type of sentence: How beautifully the poet describes freedom!",
-              "marks": {
-                "value": 1,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": null,
-          "heading": null,
-          "text": "A2. Do as directed: (Any two)",
-          "marks": {
-            "value": 4,
-            "source": "explicit"
-          },
-          "childRelation": "sequential",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(1)",
-              "heading": null,
-              "text": "Change into indirect speech (Interrogative): The hermit said, “Why have you come here?”",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(2)",
-              "heading": null,
-              "text": "Convert into Past Perfect Continuous Tense: Stephen Hawking studies the universe deeply.",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(3)",
-              "heading": null,
-              "text": "Prepare a word register of ‘house’: (four words)",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.1 B)",
-          "heading": null,
-          "text": "Do as directed: (Any one)",
-          "marks": {
-            "value": 2,
-            "source": "explicit"
-          },
-          "childRelation": "sequential",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "(1)",
-              "heading": null,
-              "text": "Identify the clause and state its type: When I was young, there was an amazing publication called ‘The Whole Earth Catalogue’.",
+              "text": "(A) Why was the Simon Commission boycotted in India in 1928? Mention three points.",
               "marks": {
                 "value": null,
                 "source": "unknown"
@@ -182,9 +40,95 @@
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "(2)",
+              "number": null,
               "heading": null,
-              "text": "Change the degree: Dr. Kalam was one of the greatest scientists in India.",
+              "text": "(B) State three major causes for the failure of the Revolt of 1857.",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            }
+          ]
+        },
+        {
+          "formatRole": "main_question",
+          "type": "question",
+          "number": "2",
+          "heading": null,
+          "text": null,
+          "marks": {
+            "value": 3,
+            "source": "explicit"
+          },
+          "childRelation": "choose_one",
+          "content": [],
+          "children": [
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(A) Explain any three architectural features of the Indus Valley Civilisation cities.",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(B) Describe three key features of Emperor Ashoka's Dhamma policy.",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            }
+          ]
+        },
+        {
+          "formatRole": "main_question",
+          "type": "question",
+          "number": "3",
+          "heading": null,
+          "text": null,
+          "marks": {
+            "value": 3,
+            "source": "explicit"
+          },
+          "childRelation": "choose_one",
+          "content": [],
+          "children": [
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(A) How did print culture promote the growth of nationalism in 19th-century India?",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(B) How did the First World War create a new economic and political situation in India?",
               "marks": {
                 "value": null,
                 "source": "unknown"
@@ -198,251 +142,44 @@
       ]
     },
     {
-      "heading": "SECTION II – TEXTUAL PASSAGES",
+      "heading": "SECTION B – Long Answer Questions with Internal Choice (OR)",
       "items": [
         {
           "formatRole": "main_question",
           "type": "question",
-          "number": "Q.2 A)",
-          "heading": "Reading Skills, Vocabulary and Grammar",
-          "text": "Read the following passage and do the activities.",
+          "number": "4",
+          "heading": null,
+          "text": null,
           "marks": {
-            "value": 10,
+            "value": 5,
             "source": "explicit"
           },
-          "childRelation": "sequential",
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "As of 2009, there are 890 World Heritage Sites that are located in 148 countries. 689 of these sites are cultural and include places like the Sydney Opera House in Australia and the Historic Centre of Vienna in Austria. 176 are natural and feature such locations as the U.S.’s Yellowstone and Grand Canyon National Parks. 25 of the World Heritage Sites are considered mixed, i.e. natural and cultural. Peru’s Machu Picchu is one of these. Italy has the highest number of World Heritage Sites with 44. India has 36 (28 cultural, 7 natural and 1 mixed) World Heritage Sites. The World Heritage Committee has divided the world’s countries into five geographic zones which include (1) Africa, (2) Arab States, (3) Asia Pacific (including Australia and Oceania), (4) Europe and North America and (5) Latin America and the Caribbean."
-            },
-            {
-              "type": "paragraph",
-              "text": "WORLD HERITAGE SITES IN DANGER"
-            },
-            {
-              "type": "paragraph",
-              "text": "Like many natural, historic and cultural sites around the world, many World Heritage Sites are in danger of being destroyed or lost due to war, poaching, natural disasters like earthquakes, uncontrolled urbanisation, heavy tourist traffic and environmental factors like air pollution and acid rain."
-            }
-          ],
+          "childRelation": "choose_one",
+          "content": [],
           "children": [
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "A1",
+              "number": null,
               "heading": null,
-              "text": "Name the following:",
+              "text": "(A) Trace the role of Mahatma Gandhi in transforming the Indian National Movement into a mass movement between 1917 and 1942.",
               "marks": {
-                "value": 2,
-                "source": "explicit"
+                "value": null,
+                "source": "unknown"
               },
-              "childRelation": "sequential",
+              "childRelation": null,
               "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "A mixed World Heritage Site in Peru: …………………",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "The country having 44 World Heritage Sites: …………………",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iii)",
-                  "heading": null,
-                  "text": "The committee that divided the world into five geographic zones: …………………",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iv)",
-                  "heading": null,
-                  "text": "The environmental factor causing damage to Heritage Sites: …………………",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "Name the following:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [
-                {
-                  "type": "table",
-                  "title": null,
-                  "rows": [
-                    [
-                      "Category",
-                      "Information from the passage"
-                    ],
-                    [
-                      "Number of Cultural Sites",
-                      ""
-                    ],
-                    [
-                      "Number of Natural Sites",
-                      ""
-                    ],
-                    [
-                      "Number of Mixed Sites",
-                      ""
-                    ],
-                    [
-                      "Two manmade factors",
-                      ""
-                    ]
-                  ]
-                }
-              ],
               "children": []
             },
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "A3",
+              "number": null,
               "heading": null,
-              "text": "Vocabulary:",
+              "text": "(B) Analyse the reasons why different social groups (peasants, industrialists, and women) participated in the Civil Disobedience Movement.",
               "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Give the noun forms of:",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "text": "(a) cultural – …………………          (b) geographic – …………………"
-                    }
-                  ],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Pick out from the passage:",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "text": "(a) one proper noun: …………………          (b) one adjective: …………………"
-                    }
-                  ],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A4",
-              "heading": null,
-              "text": "Do as directed:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Rewrite using Past Perfect Tense: The World Heritage Committee divides the world into five zones.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Rewrite the sentence using ‘not only…but also’: Mixed sites are natural and cultural.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A5",
-              "heading": null,
-              "text": "Suggest any two practical steps that can help reduce damage to World Heritage Sites.",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
+                "value": null,
+                "source": "unknown"
               },
               "childRelation": null,
               "content": [],
@@ -453,300 +190,82 @@
         {
           "formatRole": "main_question",
           "type": "question",
-          "number": "Q.2 B)",
+          "number": "5",
           "heading": null,
-          "text": "Read the following passage and do the activities.",
+          "text": null,
           "marks": {
-            "value": 10,
+            "value": 5,
             "source": "explicit"
           },
-          "childRelation": "sequential",
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "Though everyone else was very happy, I was not. I did not understand classical music. I thought I was tone-deaf. I sat down so that I would not be impolite and waited for the concert to begin. I did not pay attention to the music after it began."
-            },
-            {
-              "type": "paragraph",
-              "text": "After a while, I heard everyone clapping, so I realised that the piece was over. Just then I heard a gentle, but firm voice saying, “You’re fond of Bach?”"
-            },
-            {
-              "type": "paragraph",
-              "text": "I knew as much about Bach as I did about nuclear physics. I was going to say something ordinary so that I could get out of the situation. I turned in order to look at my neighbour and I saw a very famous face. It was someone with a shock of white hair and a pipe."
-            },
-            {
-              "type": "paragraph",
-              "text": "I knew that I must tell this man the truth. He looked at me as if my answer was very important."
-            },
-            {
-              "type": "paragraph",
-              "text": "“I do not know anything about Bach”, I said, “I have never heard any of his music.” He looked surprised."
-            },
-            {
-              "type": "paragraph",
-              "text": "“You have never heard of Bach?” he asked."
-            },
-            {
-              "type": "paragraph",
-              "text": "He made it sound as if I had said that I had never taken a bath!"
-            },
-            {
-              "type": "paragraph",
-              "text": "“I’d like to understand music so that I could understand Bach,” I said, “but I’m not able to. I’m tone-deaf.”"
-            }
-          ],
+          "childRelation": "choose_one",
+          "content": [],
           "children": [
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "B1",
+              "number": null,
               "heading": null,
-              "text": "State whether the following statements are True or False:",
+              "text": "(A) Compare the administrative reforms introduced by Akbar with those of Sher Shah Suri.",
               "marks": {
-                "value": 2,
-                "source": "explicit"
+                "value": null,
+                "source": "unknown"
               },
-              "childRelation": "sequential",
+              "childRelation": null,
               "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "The writer was confident about his understanding of classical music.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "The writer listened carefully to the entire concert.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iii)",
-                  "heading": null,
-                  "text": "The stranger asked the writer about Bach.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iv)",
-                  "heading": null,
-                  "text": "The writer claimed to have heard Bach’s music before.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
+              "children": []
             },
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "B2",
+              "number": null,
               "heading": null,
-              "text": "Complete the following statements:",
+              "text": "(B) Explain the causes and consequences of the Industrial Revolution in 18th–19th century Britain.",
               "marks": {
-                "value": 2,
-                "source": "explicit"
+                "value": null,
+                "source": "unknown"
               },
-              "childRelation": "sequential",
+              "childRelation": null,
               "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "The writer remained seated quietly so that ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "The comparison with nuclear physics suggests that ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iii)",
-                  "heading": null,
-                  "text": "The stranger’s surprise indicates that ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iv)",
-                  "heading": null,
-                  "text": "The writer’s final response shows that ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
+              "children": []
+            }
+          ]
+        },
+        {
+          "formatRole": "main_question",
+          "type": "question",
+          "number": "6",
+          "heading": null,
+          "text": null,
+          "marks": {
+            "value": 5,
+            "source": "explicit"
+          },
+          "childRelation": "choose_one",
+          "content": [],
+          "children": [
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(A) Describe the stages of the unification of Italy, highlighting the roles of Mazzini, Cavour, and Garibaldi.",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
             },
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "B3",
+              "number": null,
               "heading": null,
-              "text": null,
+              "text": "(B) Examine the cultural processes through which a sense of collective belonging developed among Indians during the freedom struggle.",
               "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Form antonyms by adding suitable prefixes:",
-                  "marks": {
-                    "value": 1,
-                    "source": "explicit"
-                  },
-                  "childRelation": null,
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "text": "(a) able × …………………          (b) polite × …………………"
-                    }
-                  ],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Give one word for the following:",
-                  "marks": {
-                    "value": 1,
-                    "source": "explicit"
-                  },
-                  "childRelation": null,
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "text": "(a) A person who cannot distinguish musical tones → …………………"
-                    },
-                    {
-                      "type": "paragraph",
-                      "text": "(b) A person sitting next to another → …………………"
-                    }
-                  ],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B4",
-              "heading": null,
-              "text": "Do as directed:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Identify the type of clause: I sat down so that I would not be impolite.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Rewrite using ‘not only – but also’: He was gentle. He was firm.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B5",
-              "heading": null,
-              "text": "Learning something new often begins with admitting what we do not know. Explain how this idea is reflected in the writer’s experience.",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
+                "value": null,
+                "source": "unknown"
               },
               "childRelation": null,
               "content": [],
@@ -757,119 +276,75 @@
       ]
     },
     {
-      "heading": "SECTION III – POETRY",
+      "heading": "SECTION C – Flowchart Analysis & Completion Questions",
       "items": [
         {
           "formatRole": "main_question",
           "type": "question",
-          "number": "Q.3 A)",
+          "number": "7",
           "heading": null,
-          "text": "Read the following extract and do the activities.",
+          "text": "Study the flowchart below and answer the questions that follow:",
           "marks": {
-            "value": 5,
+            "value": 8,
             "source": "explicit"
           },
           "childRelation": "sequential",
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "I remember the night my mother\nwas stung by a scorpion. Ten hours\nof steady rain had driven him\nto crawl beneath a sack of rice.\nParting with his poison – flash\nof diabolic tail in the dark room –\nhe risked the rain again.\nThe peasants came like swarms of flies\nand buzzed the name of God a hundred times\nto paralyse the Evil One.\nWith candles and with lanterns\nthrowing giant scorpion shadows\non the mud-baked walls\nthey searched for him: he was not found."
-            }
-          ],
+          "content": [],
           "children": [
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "A1",
+              "number": "a",
               "heading": null,
-              "text": "Complete the following:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "The scorpion entered the house because of ………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "The villagers searched for the scorpion using ………………… and ………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "Complete the following table:",
+              "text": "Which repressive law preceded the Jallianwala Bagh Massacre in 1919?",
               "marks": {
                 "value": 2,
                 "source": "explicit"
               },
               "childRelation": null,
-              "content": [
-                {
-                  "type": "table",
-                  "title": null,
-                  "rows": [
-                    [
-                      "Action of villagers",
-                      "What it shows about them"
-                    ],
-                    [
-                      "Buzzing the name of God",
-                      ""
-                    ],
-                    [
-                      "Searching with candles / lanterns",
-                      ""
-                    ]
-                  ]
-                }
-              ],
+              "content": [],
               "children": []
             },
             {
               "formatRole": "sub_question",
               "type": "question",
-              "number": "A3",
+              "number": "b",
               "heading": null,
-              "text": "Identify the figure of speech and explain why:",
+              "text": "Name the incident that led to the sudden withdrawal of the Non-Cooperation Movement in 1922.",
               "marks": {
-                "value": 1,
+                "value": 2,
                 "source": "explicit"
               },
               "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "throwing giant scorpion shadows\non the mud-baked walls"
-                }
-              ],
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": "c",
+              "heading": null,
+              "text": "From which place did the Dandi March start, and what law was symbolically broken?",
+              "marks": {
+                "value": 2,
+                "source": "explicit"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": "d",
+              "heading": null,
+              "text": "State the slogan given by Mahatma Gandhi during the Quit India Movement of 1942.",
+              "marks": {
+                "value": 2,
+                "source": "explicit"
+              },
+              "childRelation": null,
+              "content": [],
               "children": []
             }
           ]
@@ -877,640 +352,134 @@
         {
           "formatRole": "main_question",
           "type": "question",
-          "number": "Q.3 B)",
+          "number": "8",
           "heading": null,
-          "text": "Read the following poem and write an appreciation of it with the help of the given points in a paragraph:",
+          "text": "Analyse Flowchart 2 (French Revolution) and answer the questions below:",
           "marks": {
-            "value": 5,
+            "value": 10,
+            "source": "explicit"
+          },
+          "childRelation": "sequential",
+          "content": [],
+          "children": [
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": "a",
+              "heading": null,
+              "text": "What were the three estates in pre-revolutionary French society?",
+              "marks": {
+                "value": 2,
+                "source": "explicit"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": "b",
+              "heading": null,
+              "text": "Why is 14 July 1789 celebrated as a major turning point in French history?",
+              "marks": {
+                "value": 2,
+                "source": "explicit"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": "c",
+              "heading": null,
+              "text": "Explain two key principles enshrined in the Declaration of the Rights of Man and Citizen.",
+              "marks": {
+                "value": 3,
+                "source": "explicit"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            }
+          ]
+        },
+        {
+          "formatRole": "main_question",
+          "type": "question",
+          "number": "8(d)",
+          "heading": null,
+          "text": null,
+          "marks": {
+            "value": 3,
+            "source": "explicit"
+          },
+          "childRelation": "choose_one",
+          "content": [],
+          "children": [
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(A) Why is the period of 1793–94 called the 'Reign of Terror' under Maximilien Robespierre?",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            },
+            {
+              "formatRole": "sub_question",
+              "type": "question",
+              "number": null,
+              "heading": null,
+              "text": "(B) How did the political instability of the Directory pave the way for the rise of Napoleon Bonaparte in 1799?",
+              "marks": {
+                "value": null,
+                "source": "unknown"
+              },
+              "childRelation": null,
+              "content": [],
+              "children": []
+            }
+          ]
+        },
+        {
+          "formatRole": "main_question",
+          "type": "question",
+          "number": "9",
+          "heading": null,
+          "text": "Complete the missing boxes [A], [B], [C], and [D] in Flowchart 3 below:",
+          "marks": {
+            "value": 8,
             "source": "explicit"
           },
           "childRelation": null,
           "content": [
             {
-              "type": "paragraph",
-              "text": "A Thing of Beauty is a Joy for Ever\nA thing of beauty is a joy for ever:\nIts loveliness increases; it will never\nPass into nothingness; but still will keep\nA bower quiet for us, and a sleep\nFull of sweet dreams, and health, and quiet breathing.\nTherefore, on every morrow, are we wreathing\nA flowery band to bind us to the earth,\nSpite of despondence, of the inhuman dearth\nOf noble natures, of the gloomy days,\nOf all the unhealthy and o’er-darkened ways\nMade for our searching: yes, in spite of all,\nSome shape of beauty moves away the pall\nFrom our dark spirits. Such the sun, the moon,\nTrees old, and young, sprouting a shady boon\nFor simple sheep; and such are daffodils\nWith the green world they live in; and clear rills\nThat for themselves a cooling covert make\n’Gainst the hot season; the mid forest brake,\nRich with a sprinkling of fair musk-rose blooms:\nAnd such too is the grandeur of the dooms\nWe have imagined for the mighty dead;\nAll lovely tales that we have heard or read:\nAn endless fountain of immortal drink,\nPouring unto us from the heaven’s brink.\nNor do we merely feel these essences\nFor one short hour; no, even as the trees\nThat whisper round a temple become soon\nDear as the temple’s self, so does the moon,\nThe passion poesy, glories infinite,\nHaunt us till they become a cheering light\nUnto our souls, and bound to us so fast,\nThat, whether there be shine, or gloom o’ercast,\nThey always must be with us, or we die.\n– John Keats"
-            },
-            {
-              "type": "paragraph",
-              "text": "Points:\n• The title\t½\n• The poet\t½\n• Rhyme scheme\t1\n• Figures of speech\t1\n• Central idea/Theme\t2"
+              "type": "table",
+              "rows": [
+                [
+                  "[A] Chief Minister",
+                  "[B] Second War",
+                  "[C] Palace Name",
+                  "[D] Emperor Name"
+                ],
+                [
+                  "__________________",
+                  "__________________",
+                  "__________________",
+                  "__________________"
+                ]
+              ]
             }
           ],
           "children": []
-        }
-      ]
-    },
-    {
-      "heading": "SECTION IV – NON-TEXTUAL PASSAGE",
-      "items": [
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.4 A)",
-          "heading": "Reading Skills, Vocabulary, Grammar and Summary",
-          "text": "Read the following passage and complete the activities.",
-          "marks": {
-            "value": 10,
-            "source": "explicit"
-          },
-          "childRelation": "sequential",
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "Rainwater harvesting is an age-old method of collecting and storing rainwater for future use. It is becoming increasingly important because of water scarcity in many parts of the world. In this method, rainwater from rooftops and open spaces is collected through pipes and stored in tanks, wells or underground reservoirs."
-            },
-            {
-              "type": "paragraph",
-              "text": "Rainwater harvesting helps in raising the groundwater level and reduces the risk of floods during heavy rainfall. It also decreases dependence on rivers, lakes and municipal water supply. The collected water can be used for gardening, washing, farming and even for drinking after proper filtration."
-            },
-            {
-              "type": "paragraph",
-              "text": "Many schools, housing societies and public buildings have started installing rainwater harvesting systems. Governments and environmental organisations are also creating awareness about water conservation. Experts believe that every household should adopt this method to save water for future generations."
-            }
-          ],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A1",
-              "heading": null,
-              "text": "Complete the following sentences with the help of the passage:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Rainwater harvesting is an ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Rainwater is collected from ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iii)",
-                  "heading": null,
-                  "text": "Collected rainwater is stored in ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(iv)",
-                  "heading": null,
-                  "text": "Governments and environmental organisations are creating awareness about ……………………………….",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "Pick out the sentences that prove the following:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Rainwater harvesting reduces dependence on other water sources.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "People are becoming aware about water conservation.",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A3",
-              "heading": null,
-              "text": "Complete the table:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "table",
-                  "title": null,
-                  "rows": [
-                    [
-                      "Word from the passage",
-                      "Meaning"
-                    ],
-                    [
-                      "scarcity",
-                      ""
-                    ],
-                    [
-                      "filtration",
-                      ""
-                    ],
-                    [
-                      "conservation",
-                      ""
-                    ],
-                    [
-                      "reservoirs",
-                      ""
-                    ]
-                  ]
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A4",
-              "heading": null,
-              "text": "Do as directed:",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": "sequential",
-              "content": [],
-              "children": [
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(i)",
-                  "heading": null,
-                  "text": "Many schools, housing societies and public buildings have started installing rainwater harvesting systems. (Rewrite in passive voice.)",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                },
-                {
-                  "formatRole": "sub_question",
-                  "type": "question",
-                  "number": "(ii)",
-                  "heading": null,
-                  "text": "Rainwater is collected through pipes and stored in tanks. (Pick out the prepositions.)",
-                  "marks": {
-                    "value": null,
-                    "source": "unknown"
-                  },
-                  "childRelation": null,
-                  "content": [],
-                  "children": []
-                }
-              ]
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A5",
-              "heading": null,
-              "text": "Suggest any two ways by which students can help in saving water at school and at home.",
-              "marks": {
-                "value": 2,
-                "source": "explicit"
-              },
-              "childRelation": null,
-              "content": [],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.4 B)",
-          "heading": null,
-          "text": "Summary Writing:",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": null,
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "Write a short summary of the passage given in Q.4 (A) and suggest a suitable title."
-            }
-          ],
-          "children": []
-        }
-      ]
-    },
-    {
-      "heading": "SECTION V – WRITING SKILLS",
-      "items": [
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.5 A)",
-          "heading": null,
-          "text": "Letter Writing: (A1 or A2) Do any one of the following.",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": "choose_one",
-          "content": [
-            {
-              "type": "paragraph",
-              "text": "Imagine that you are Aarav/Aarohi Deshmukh, residing at Shantinagar, Pune. Attempt any one letter based on the given situation:\nResidents upset due to garbage problem in Shantinagar Area.\n→ Garbage not collected regularly\n→ Overflowing dustbins\n→ Foul smell and mosquito breeding\n→ Health problems increasing\n→ Residents facing inconvenience\n→ Several complaints already ignored"
-            }
-          ],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A1",
-              "heading": null,
-              "text": "Formal Letter:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Write a letter to the Municipal Commissioner complaining about the poor garbage management in your area and request immediate action."
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "Informal Letter:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Write a letter to your friend describing the problems caused due to unclean surroundings and how citizens should help keep the city clean."
-                }
-              ],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.6 A)",
-          "heading": null,
-          "text": "Information Transfer: (A1 or A2) Do any one.",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": "choose_one",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A1",
-              "heading": null,
-              "text": "Verbal to Non-verbal:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Read the following information given in the paragraph and complete the process chart:"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Process of Online Shopping\nOnline shopping has become very popular in recent years because it saves time and offers many choices to customers. The process begins when a customer visits a shopping website or mobile application. The customer searches for a product and compares its price, features and reviews. After selecting the desired item, it is added to the shopping cart.\nNext, the customer enters delivery details such as address and contact number. Payment can be made through debit cards, credit cards, net banking or cash on delivery. Once the payment is completed, the company confirms the order through email or message. The product is then packed and shipped from the warehouse to the customer’s address. Finally, the customer receives the product and may provide feedback or ratings based on the shopping experience.\nOnline shopping provides convenience and doorstep delivery, but customers should always buy products from trusted websites to avoid fraud."
-                },
-                {
-                  "type": "flowchart",
-                  "title": "Process of Online Shopping",
-                  "direction": "vertical",
-                  "roots": [
-                    {
-                      "text": "",
-                      "children": [
-                        {
-                          "text": "",
-                          "children": [
-                            {
-                              "text": "",
-                              "children": [
-                                {
-                                  "text": "",
-                                  "children": [
-                                    {
-                                      "text": "",
-                                      "children": [
-                                        {
-                                          "text": "",
-                                          "children": [
-                                            {
-                                              "text": "",
-                                              "children": [
-                                                {
-                                                  "text": "",
-                                                  "children": []
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "Non-verbal to Verbal:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Observe the following web-chart and transfer the information into two paragraphs. Suggest a suitable title:"
-                },
-                {
-                  "type": "table",
-                  "title": null,
-                  "rows": [
-                    [
-                      "Discipline in life",
-                      "Time management",
-                      "Hard work"
-                    ],
-                    [
-                      "Strong desire to learn",
-                      "Success of students",
-                      "Good Physical and emotional health"
-                    ],
-                    [
-                      "Learning from mistakes",
-                      "Will power and determination",
-                      "Desire to excel"
-                    ]
-                  ]
-                }
-              ],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.6 B)",
-          "heading": null,
-          "text": "Attempt any one of the following:",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": "choose_one",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B1",
-              "heading": null,
-              "text": "Drafting a speech:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Prepare a speech to be delivered for the Road Safety Awareness Rally organised by your school. The topic given to you is ‘Road Safety is Life Safety’.\nUse the following points:\n→ Follow traffic rules\n→ Importance of helmets and seat belts\n→ Dangers of mobile phones while driving\n→ Role of citizens in preventing accidents"
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B2",
-              "heading": null,
-              "text": "View-Counterview:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Write your counterview on ‘Competitive exams alone decide a student’s ability’:\nViews:\n→ Equal platform for all students\n→ Tests academic knowledge properly\n→ Helps in selecting deserving candidates\n→ Encourages hard work and discipline"
-                }
-              ],
-              "children": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "SECTION VI – CREATIVE WRITING",
-      "items": [
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.7 A)",
-          "heading": null,
-          "text": "Attempt any one of the following:",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": "choose_one",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A1",
-              "heading": null,
-              "text": "Expand the Theme Idea:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Expand the following idea into a paragraph of about 100 words: Kindness is a language which the deaf can hear and the blind can see."
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "A2",
-              "heading": null,
-              "text": "News Report:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Prepare a news report based on the following headline: ‘Citizens Celebrate Car-Free Sunday to Reduce Pollution’"
-                }
-              ],
-              "children": []
-            }
-          ]
-        },
-        {
-          "formatRole": "main_question",
-          "type": "question",
-          "number": "Q.7 B)",
-          "heading": null,
-          "text": "Developing a story OR Narrating an experience:",
-          "marks": {
-            "value": 5,
-            "source": "explicit"
-          },
-          "childRelation": "choose_one",
-          "content": [],
-          "children": [
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B1",
-              "heading": null,
-              "text": "Developing a story:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Develop a story and suggest a suitable title. The beginning is given: When Meera opened the door that night, she was surprised to see a small child standing alone in the rain…"
-                }
-              ],
-              "children": []
-            },
-            {
-              "formatRole": "sub_question",
-              "type": "question",
-              "number": "B2",
-              "heading": null,
-              "text": "Narrating an experience:",
-              "marks": {
-                "value": null,
-                "source": "unknown"
-              },
-              "childRelation": null,
-              "content": [
-                {
-                  "type": "paragraph",
-                  "text": "Narrate an experience with the given beginning: As soon as I entered the examination hall, I realised that I had forgotten something very important…"
-                }
-              ],
-              "children": []
-            }
-          ]
         }
       ]
     }

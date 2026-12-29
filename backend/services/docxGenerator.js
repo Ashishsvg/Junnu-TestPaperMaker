@@ -13,6 +13,8 @@ const {
 
 const createFlowchartTable = require("./flowchartTableRenderer");
 
+const PAGE_WIDTH = 10224;
+
 // Always insert generated content before Word section properties.
 const addParagraph = (body, paragraph) => {
   const sectionProperties = Array.from(body.childNodes).find(
@@ -37,7 +39,157 @@ const addText = (body, text, options = {}) => {
   addParagraph(body, paragraph);
 };
 
-// Render paragraphs, tables, flowcharts and lists.
+// Create a borderless Word table for MCQ options.
+const createMcqTable = (doc, options, columnCount) => {
+  const table = doc.createElementNS(
+    "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+    "w:tbl",
+  );
+
+  const ns = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+
+  const properties = doc.createElementNS(ns, "w:tblPr");
+
+  const width = doc.createElementNS(ns, "w:tblW");
+  width.setAttribute("w:w", String(PAGE_WIDTH));
+  width.setAttribute("w:type", "dxa");
+  properties.appendChild(width);
+
+  const borders = doc.createElementNS(ns, "w:tblBorders");
+
+  ["top", "left", "bottom", "right", "insideH", "insideV"].forEach((side) => {
+    const border = doc.createElementNS(ns, `w:${side}`);
+    border.setAttribute("w:val", "nil");
+    borders.appendChild(border);
+  });
+
+  properties.appendChild(borders);
+
+  const layout = doc.createElementNS(ns, "w:tblLayout");
+  layout.setAttribute("w:type", "fixed");
+  properties.appendChild(layout);
+
+  table.appendChild(properties);
+
+  const columnWidth = Math.floor(PAGE_WIDTH / columnCount);
+
+  const grid = doc.createElementNS(ns, "w:tblGrid");
+
+  for (let i = 0; i < columnCount; i++) {
+    const column = doc.createElementNS(ns, "w:gridCol");
+    column.setAttribute("w:w", String(columnWidth));
+    grid.appendChild(column);
+  }
+
+  table.appendChild(grid);
+
+  // Add options row by row.
+  for (let i = 0; i < options.length; i += columnCount) {
+    const row = doc.createElementNS(ns, "w:tr");
+
+    for (let j = 0; j < columnCount; j++) {
+      const option = options[i + j];
+
+      const cell = doc.createElementNS(ns, "w:tc");
+
+      const cellProperties = doc.createElementNS(ns, "w:tcPr");
+
+      const cellWidth = doc.createElementNS(ns, "w:tcW");
+      cellWidth.setAttribute("w:w", String(columnWidth));
+      cellWidth.setAttribute("w:type", "dxa");
+
+      cellProperties.appendChild(cellWidth);
+
+      if (!option) {
+        const span = doc.createElementNS(ns, "w:gridSpan");
+        span.setAttribute("w:val", "1");
+        cellProperties.appendChild(span);
+      }
+
+      cell.appendChild(cellProperties);
+
+      const paragraph = createParagraph(doc, {
+        alignment: option ? "left" : "center",
+        spacingBefore: 40,
+        spacingAfter: 40,
+      });
+
+      if (option) {
+        const label = option.label || "";
+        const text = option.text || "";
+
+        paragraph.appendChild(createRun(doc, `${label} ${text}`.trim()));
+      }
+
+      cell.appendChild(paragraph);
+      row.appendChild(cell);
+    }
+
+    table.appendChild(row);
+  }
+
+  return table;
+};
+
+// Decide whether four options comfortably fit on one line.
+const getMcqColumnCount = (options) => {
+  if (options.length < 4) {
+    return 2;
+  }
+
+  const longestOption = Math.max(
+    ...options.map((option) => {
+      return `${option.label || ""} ${option.text || ""}`.trim().length;
+    }),
+  );
+
+  return longestOption <= 18 ? 4 : 2;
+};
+
+// Render MCQ options.
+const renderMcq = (body, block) => {
+  const options = block.options || [];
+
+  if (!options.length) return;
+
+  const doc = body.ownerDocument;
+
+  const columnCount = getMcqColumnCount(options);
+
+  // An odd number of options leaves one final option.
+  // Center it rather than dropping or merging its content.
+  if (options.length % 2 !== 0) {
+    const regularOptions = options.slice(0, -1);
+
+    if (regularOptions.length > 0) {
+      addParagraph(body, createMcqTable(doc, regularOptions, columnCount));
+    }
+
+    const lastOption = options[options.length - 1];
+
+    const paragraph = createRichParagraph(
+      doc,
+      [
+        {
+          text: `${lastOption.label || ""} ${lastOption.text || ""}`.trim(),
+        },
+      ],
+      {
+        alignment: "center",
+        spacingBefore: 40,
+        spacingAfter: 40,
+      },
+    );
+
+    addParagraph(body, paragraph);
+
+    return;
+  }
+
+  addParagraph(body, createMcqTable(doc, options, columnCount));
+};
+
+// Render paragraphs, tables, flowcharts, lists and MCQs.
 const renderContentBlock = (body, block) => {
   const doc = body.ownerDocument;
 
@@ -87,6 +239,11 @@ const renderContentBlock = (body, block) => {
       break;
     }
 
+    case "mcq": {
+      renderMcq(body, block);
+      break;
+    }
+
     default:
       break;
   }
@@ -110,6 +267,7 @@ const makeQuestionLabelNormal = (paragraph) => {
     boldElements[0].parentNode.removeChild(boldElements[0]);
   }
 };
+
 const isActivityHeading = (item) => {
   const value = `${item.number || ""} ${item.heading || ""}`.trim();
 
@@ -143,6 +301,7 @@ const renderQuestion = (
     ) ||
     hasChildren ||
     hasContent;
+
   const marks = item.marks?.value;
 
   const hasMarks = marks !== null && marks !== undefined;
@@ -158,7 +317,6 @@ const renderQuestion = (
         spacingAfter: 80,
       });
 
-      // Ordinary nested questions are not bold.
       if (!shouldBeBold) {
         makeQuestionLabelNormal(paragraph);
       }
@@ -207,6 +365,7 @@ const renderQuestion = (
 
       addParagraph(body, orParagraph);
     }
+
     renderQuestion(body, child, false, showMarks);
   });
 };

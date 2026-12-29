@@ -111,23 +111,101 @@ const addRightTabStop = (doc, paragraph, position = 10224) => {
 };
 
 // Create a paragraph with question text and right-aligned marks.
+
 const createMarksParagraph = (doc, questionText, marks, options = {}) => {
-  const paragraph = createParagraph(doc, options);
+  const ns = W_NS;
 
-  addRightTabStop(doc, paragraph);
+  const table = doc.createElementNS(ns, "w:tbl");
 
-  paragraph.appendChild(createRun(doc, questionText, { bold: true }));
+  // Table properties
+  const tableProperties = doc.createElementNS(ns, "w:tblPr");
 
-  // Insert a tab to jump to the right-aligned tab stop.
-  const tabRun = doc.createElementNS(W_NS, "w:r");
-  const tabElement = doc.createElementNS(W_NS, "w:tab");
+  const tableWidth = doc.createElementNS(ns, "w:tblW");
+  tableWidth.setAttribute("w:w", "10224");
+  tableWidth.setAttribute("w:type", "dxa");
 
-  tabRun.appendChild(tabElement);
-  paragraph.appendChild(tabRun);
+  tableProperties.appendChild(tableWidth);
 
-  paragraph.appendChild(createRun(doc, `${marks} Marks`, { bold: true }));
+  // Fixed column layout
+  const layout = doc.createElementNS(ns, "w:tblLayout");
+  layout.setAttribute("w:type", "fixed");
+  tableProperties.appendChild(layout);
 
-  return paragraph;
+  // Remove all visible borders
+  const borders = doc.createElementNS(ns, "w:tblBorders");
+
+  ["top", "left", "bottom", "right", "insideH", "insideV"].forEach((side) => {
+    const border = doc.createElementNS(ns, `w:${side}`);
+    border.setAttribute("w:val", "nil");
+    borders.appendChild(border);
+  });
+
+  tableProperties.appendChild(borders);
+  table.appendChild(tableProperties);
+
+  // Define column widths
+  const grid = doc.createElementNS(ns, "w:tblGrid");
+
+  const questionWidth = 8800;
+  const marksWidth = 1424;
+
+  [questionWidth, marksWidth].forEach((width) => {
+    const column = doc.createElementNS(ns, "w:gridCol");
+    column.setAttribute("w:w", String(width));
+    grid.appendChild(column);
+  });
+
+  table.appendChild(grid);
+
+  // Create the row
+  const row = doc.createElementNS(ns, "w:tr");
+
+  // Question cell
+  const questionCell = doc.createElementNS(ns, "w:tc");
+  const questionCellProperties = doc.createElementNS(ns, "w:tcPr");
+
+  const questionCellWidth = doc.createElementNS(ns, "w:tcW");
+  questionCellWidth.setAttribute("w:w", String(questionWidth));
+  questionCellWidth.setAttribute("w:type", "dxa");
+
+  questionCellProperties.appendChild(questionCellWidth);
+  questionCell.appendChild(questionCellProperties);
+
+  const questionParagraph = createParagraph(doc, {
+    ...options,
+    alignment: "left",
+  });
+
+  questionParagraph.appendChild(createRun(doc, questionText, { bold: true }));
+
+  questionCell.appendChild(questionParagraph);
+
+  // Marks cell
+  const marksCell = doc.createElementNS(ns, "w:tc");
+  const marksCellProperties = doc.createElementNS(ns, "w:tcPr");
+
+  const marksCellWidth = doc.createElementNS(ns, "w:tcW");
+  marksCellWidth.setAttribute("w:w", String(marksWidth));
+  marksCellWidth.setAttribute("w:type", "dxa");
+
+  marksCellProperties.appendChild(marksCellWidth);
+  marksCell.appendChild(marksCellProperties);
+
+  const marksParagraph = createParagraph(doc, {
+    ...options,
+    alignment: "right",
+  });
+
+  marksParagraph.appendChild(createRun(doc, `${marks} Marks`, { bold: true }));
+
+  marksCell.appendChild(marksParagraph);
+
+  row.appendChild(questionCell);
+  row.appendChild(marksCell);
+
+  table.appendChild(row);
+
+  return table;
 };
 
 const createRichParagraph = (doc, segments, options = {}) => {
