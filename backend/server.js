@@ -23,6 +23,9 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send("Junnu API is running!");
 });
+app.get("/api/documents/test", (req, res) => {
+  res.json({ success: true, message: "Document routes are reachable!" });
+});
 
 // Document routes
 app.use("/api/documents", documentRoutes);
