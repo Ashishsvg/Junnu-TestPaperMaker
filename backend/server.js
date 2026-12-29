@@ -25,7 +25,7 @@ app.get("/", (req, res) => {
 });
 
 // Document routes
-app.use("/api/documents", documentRoutes);
+app.use("api/documents", documentRoutes);
 
 // Handle upload and other middleware errors
 app.use((error, req, res, next) => {
