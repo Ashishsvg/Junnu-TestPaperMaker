@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import
 {
   Home,
@@ -11,6 +11,13 @@ import
   ShieldCheck,
   Zap,
   Menu,
+  UploadCloud,
+  Download,
+  RotateCcw,
+  AlertCircle,
+  CheckCircle2,
+  LoaderCircle,
+  X,
 } from "lucide-react";
 
 const navigation = [
@@ -196,8 +203,153 @@ function HomePage ( { onCreate } )
   );
 }
 
+
 function CreatePage ()
 {
+  const fileInputRef = useRef( null );
+
+  const [ file, setFile ] = useState( null );
+  const [ isDragging, setIsDragging ] = useState( false );
+  const [ status, setStatus ] = useState( "idle" );
+  const [ error, setError ] = useState( "" );
+  const [ downloadUrl, setDownloadUrl ] = useState( "" );
+  const [ downloadName, setDownloadName ] = useState( "formatted-question-paper.docx" );
+
+  const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
+  const validateFile = ( selectedFile ) =>
+  {
+    if ( !selectedFile ) return false;
+
+    if ( !selectedFile.name.toLowerCase().endsWith( ".docx" ) )
+    {
+      setError( "Please upload a Word document (.docx) only." );
+      setStatus( "error" );
+      return false;
+    }
+
+    if ( selectedFile.size > 10 * 1024 * 1024 )
+    {
+      setError( "File size must be less than 10 MB." );
+      setStatus( "error" );
+      return false;
+    }
+
+    if ( selectedFile.size === 0 )
+    {
+      setError( "This file is empty. Please choose another document." );
+      setStatus( "error" );
+      return false;
+    }
+
+    setError( "" );
+    setStatus( "idle" );
+    setDownloadUrl( "" );
+    setFile( selectedFile );
+    return true;
+  };
+
+  const handleFileChange = ( event ) =>
+  {
+    validateFile( event.target.files?.[ 0 ] );
+    event.target.value = "";
+  };
+
+  const handleDrop = ( event ) =>
+  {
+    event.preventDefault();
+    setIsDragging( false );
+    validateFile( event.dataTransfer.files?.[ 0 ] );
+  };
+
+  const handleUpload = async () =>
+  {
+    if ( !file ) return;
+
+    setStatus( "processing" );
+    setError( "" );
+    setDownloadUrl( "" );
+
+    try
+    {
+      const formData = new FormData();
+      formData.append( "document", file );
+
+      const response = await fetch( `${ API_URL }/api/documents/upload`, {
+        method: "POST",
+        body: formData,
+      } );
+
+      if ( !response.ok )
+      {
+        let message = "Something went wrong while processing your document.";
+
+        try
+        {
+          const result = await response.json();
+          message = result.message || message;
+        } catch
+        {
+          // Keep the default error message.
+        }
+
+        throw new Error( message );
+      }
+
+      const blob = await response.blob();
+
+      if ( !blob.size )
+      {
+        throw new Error( "The generated document is empty. Please try again." );
+      }
+
+      const url = URL.createObjectURL( blob );
+      setDownloadUrl( url );
+
+      const disposition = response.headers.get( "content-disposition" );
+      const filenameMatch = disposition?.match( /filename="?([^"]+)"?/i );
+
+      setDownloadName(
+        filenameMatch?.[ 1 ] || "formatted-question-paper.docx"
+      );
+
+      setStatus( "success" );
+    } catch ( err )
+    {
+      setError(
+        err.message === "Failed to fetch"
+          ? "Unable to connect to Junnu's server. Please make sure the backend is running."
+          : err.message
+      );
+      setStatus( "error" );
+    }
+  };
+
+  const resetUpload = () =>
+  {
+    if ( downloadUrl )
+    {
+      URL.revokeObjectURL( downloadUrl );
+    }
+
+    setFile( null );
+    setDownloadUrl( "" );
+    setError( "" );
+    setStatus( "idle" );
+  };
+
+  const handleDownload = () =>
+  {
+    if ( !downloadUrl ) return;
+
+    const link = document.createElement( "a" );
+    link.href = downloadUrl;
+    link.download = downloadName;
+    document.body.appendChild( link );
+    link.click();
+    link.remove();
+  };
+
   return (
     <div className="page">
       <div className="page-intro">
@@ -207,23 +359,187 @@ function CreatePage ()
       </div>
 
       <div className="upload-card">
-        <div className="upload-icon">
-          <FilePlus2 size={ 30 } />
-        </div>
-        <h2>Your next question paper starts here.</h2>
-        <p>
-          Upload an existing Word document. Junnu will analyze its contents
-          and generate a neatly formatted question paper.
-        </p>
-        <div className="upload-placeholder">
-          <FileText size={ 23 } />
-          <span>Document upload will be available here</span>
-        </div>
-        <span className="supported-format">SUPPORTED FORMAT · DOCX</span>
+        { status === "idle" && (
+          <>
+            <div className="upload-icon">
+              <UploadCloud size={ 30 } />
+            </div>
+
+            <h2>Upload your Word document</h2>
+            <p>
+              Select an existing question paper and Junnu will
+              automatically organize and format its contents.
+            </p>
+
+            <div
+              className={ `drop-zone ${ isDragging ? "dragging" : "" }` }
+              onDragOver={ ( event ) =>
+              {
+                event.preventDefault();
+                setIsDragging( true );
+              } }
+              onDragLeave={ () => setIsDragging( false ) }
+              onDrop={ handleDrop }
+              onClick={ () => fileInputRef.current?.click() }
+              role="button"
+              tabIndex={ 0 }
+              onKeyDown={ ( event ) =>
+              {
+                if ( event.key === "Enter" || event.key === " " )
+                {
+                  event.preventDefault();
+                  fileInputRef.current?.click();
+                }
+              } }
+            >
+              <div className="drop-icon">
+                <FilePlus2 size={ 25 } />
+              </div>
+              <h3>Drag and drop your file here</h3>
+              <span>or click to browse your device</span>
+              <button
+                className="browse-button"
+                type="button"
+                onClick={ ( event ) =>
+                {
+                  event.stopPropagation();
+                  fileInputRef.current?.click();
+                } }
+              >
+                Browse files
+              </button>
+            </div>
+
+            <input
+              ref={ fileInputRef }
+              type="file"
+              accept=".docx"
+              hidden
+              onChange={ handleFileChange }
+            />
+
+            <div className="upload-guidelines">
+              <span><CheckCircle2 size={ 14 } /> DOCX format only</span>
+              <span><CheckCircle2 size={ 14 } /> Maximum 10 MB</span>
+            </div>
+          </>
+        ) }
+
+        { file && status === "idle" && (
+          <div className="selected-file">
+            <div className="selected-file-info">
+              <div className="file-icon">
+                <FileText size={ 23 } />
+              </div>
+              <div className="file-details">
+                <strong>{ file.name }</strong>
+                <span>{ ( file.size / ( 1024 * 1024 ) ).toFixed( 2 ) } MB</span>
+              </div>
+              <button
+                className="remove-file"
+                onClick={ resetUpload }
+                aria-label="Remove selected file"
+              >
+                <X size={ 18 } />
+              </button>
+            </div>
+
+            <button className="primary-button upload-action" onClick={ handleUpload }>
+              Format my document
+              <ArrowRight size={ 18 } />
+            </button>
+          </div>
+        ) }
+
+        { status === "processing" && (
+          <div className="result-state">
+            <div className="processing-animation">
+              <LoaderCircle size={ 39 } />
+            </div>
+            <h2>Junnu is working its magic!</h2>
+            <p>
+              We're understanding your questions and preparing
+              your formatted Word document.
+            </p>
+
+            <div className="processing-file">
+              <FileText size={ 20 } />
+              <span>{ file?.name }</span>
+            </div>
+
+            <div className="processing-steps">
+              <div><CheckCircle2 size={ 17 } /> Document uploaded</div>
+              <div><LoaderCircle size={ 17 } /> Analyzing and formatting</div>
+              <div><span className="step-circle" /> Preparing download</div>
+            </div>
+            <span className="please-wait">Please keep this page open.</span>
+          </div>
+        ) }
+
+        { status === "success" && (
+          <div className="result-state">
+            <div className="success-icon">
+              <CheckCircle2 size={ 38 } />
+            </div>
+            <h2>Your question paper is ready!</h2>
+            <p>
+              Junnu has successfully formatted your document.
+              Your new Word file is ready to download.
+            </p>
+
+            <div className="processing-file">
+              <FileText size={ 20 } />
+              <span>{ downloadName }</span>
+              <CheckCircle2 className="file-success" size={ 18 } />
+            </div>
+
+            <button className="primary-button upload-action" onClick={ handleDownload }>
+              <Download size={ 18 } />
+              Download Word document
+            </button>
+
+            <button className="secondary-button" onClick={ resetUpload }>
+              <RotateCcw size={ 16 } />
+              Format another document
+            </button>
+          </div>
+        ) }
+
+        { status === "error" && (
+          <div className="result-state">
+            <div className="error-icon">
+              <AlertCircle size={ 38 } />
+            </div>
+            <h2>Oops! Something went wrong.</h2>
+            <p>{ error }</p>
+
+            <button
+              className="primary-button upload-action"
+              onClick={ () =>
+              {
+                setError( "" );
+                setStatus( "idle" );
+              } }
+            >
+              <RotateCcw size={ 17 } />
+              Try again
+            </button>
+
+            <button className="secondary-button" onClick={ resetUpload }>
+              Choose another document
+            </button>
+          </div>
+        ) }
       </div>
+
+      <p className="upload-note">
+        <ShieldCheck size={ 15 } />
+        Your document is processed securely and is not displayed publicly.
+      </p>
     </div>
   );
 }
+
 
 function AboutPage ()
 {
