@@ -1,14 +1,31 @@
 const express = require("express");
+const multer = require("multer");
 const cors = require("cors");
 require("dotenv").config();
+
+const documentRoutes = require("./routes/documentRoutes");
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
 
+// Health check
 app.get("/", (req, res) => {
   res.send("Junnu API is running!");
+});
+
+// Document routes
+app.use("/api/documents", documentRoutes);
+
+// Handle upload and other middleware errors
+app.use((error, req, res, next) => {
+  console.error("API Error:", error.message);
+
+  res.status(error instanceof multer.MulterError ? 400 : 400).json({
+    success: false,
+    message: error.message || "Something went wrong.",
+  });
 });
 
 const PORT = process.env.PORT || 5000;
